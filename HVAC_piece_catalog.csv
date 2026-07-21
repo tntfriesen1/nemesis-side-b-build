@@ -1,0 +1,198 @@
+name,set_folder,subfolder,shape,nominal_grid,variant,version,x_mm,y_mm,z_mm,x_grid_25_4mm,y_grid_25_4mm,z_in,triangles,stl_format,path
+DRMCv2 Clip Half Hole,Clip_System_v02,Clip_System_v02,Clip,,,,11.1,7.81,5.1,0.44,0.31,0.2,1928,binary,Clip_System_v02\DRMCv2 Clip Half Hole.STL
+DRMCv2 Clip Half,Clip_System_v02,Clip_System_v02,Clip,,,,11.1,7.81,5.1,0.44,0.31,0.2,2022,binary,Clip_System_v02\DRMCv2 Clip Half.STL
+DRMCv2 Clip Standard to Slim,Clip_System_v02,Clip_System_v02,Clip,,,,11.1,15.61,5.1,0.44,0.61,0.2,2676,binary,Clip_System_v02\DRMCv2 Clip Standard to Slim.STL
+DRMCv2 Clip,Clip_System_v02,Clip_System_v02,Clip,,,,11.1,15.61,5.1,0.44,0.61,0.2,4128,binary,Clip_System_v02\DRMCv2 Clip.STL
+DRMCv2 Slim Clip Half,Clip_System_v02,Clip_System_v02,Clip,,,,11.1,7.81,2.0,0.44,0.31,0.08,560,binary,Clip_System_v02\DRMCv2 Slim Clip Half.STL
+DRMCv2 Slim Clip,Clip_System_v02,Clip_System_v02,Clip,,,,11.1,15.61,2.0,0.44,0.61,0.08,1104,binary,Clip_System_v02\DRMCv2 Slim Clip.STL
+HVAC C-Kit Corner H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\C-Kit H,Corner,,,v01,43.85,43.8,39.78,1.73,1.72,1.57,23052,binary,HVAC_Floor_Style_H_001\C-Kit H\HVAC C-Kit Corner H v01.STL
+HVAC C-Kit Straight 1x1 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\C-Kit H,Straight,1x1,,v01,25.4,43.82,39.78,1.0,1.73,1.57,10662,binary,HVAC_Floor_Style_H_001\C-Kit H\HVAC C-Kit Straight 1x1 H v01.STL
+HVAC C-Kit Straight 1x2 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\C-Kit H,Straight,1x2,,v01,50.8,43.8,39.78,2.0,1.72,1.57,15462,binary,HVAC_Floor_Style_H_001\C-Kit H\HVAC C-Kit Straight 1x2 H v01.STL
+HVAC C-Kit Straight 1x3 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\C-Kit H,Straight,1x3,,v01,76.2,43.8,39.78,3.0,1.72,1.57,20238,binary,HVAC_Floor_Style_H_001\C-Kit H\HVAC C-Kit Straight 1x3 H v01.STL
+HVAC C-Kit Straight 1x4 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\C-Kit H,Straight,1x4,,v01,101.6,43.82,39.78,4.0,1.73,1.57,29232,binary,HVAC_Floor_Style_H_001\C-Kit H\HVAC C-Kit Straight 1x4 H v01.STL
+HVAC C-Kit Straight 1x5 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\C-Kit H,Straight,1x5,,v01,127.0,47.62,39.78,5.0,1.87,1.57,54708,binary,HVAC_Floor_Style_H_001\C-Kit H\HVAC C-Kit Straight 1x5 H v01.STL
+HVAC C-Kit Tile 1x1 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\C-Kit H,,1x1,,v01,25.4,25.4,17.11,1.0,1.0,0.67,3288,binary,HVAC_Floor_Style_H_001\C-Kit H\HVAC C-Kit Tile 1x1 H v01.STL
+HVAC C-Kit Tile 1x2 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\C-Kit H,,1x2,,v01,50.8,25.4,17.11,2.0,1.0,0.67,7094,binary,HVAC_Floor_Style_H_001\C-Kit H\HVAC C-Kit Tile 1x2 H v01.STL
+HVAC C-Kit Tile 2x2 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\C-Kit H,,2x2,,v01,50.8,50.8,17.11,2.0,2.0,0.67,12720,binary,HVAC_Floor_Style_H_001\C-Kit H\HVAC C-Kit Tile 2x2 H v01.STL
+HVAC D 1x1 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\Corridors,D,1x1,,v01,62.2,42.31,39.93,2.45,1.67,1.57,28128,binary,HVAC_Floor_Style_H_001\Corridors\HVAC D 1x1 H v01.STL
+HVAC I 1x1 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\Corridors,I,1x1,,v01,25.4,58.77,38.63,1.0,2.31,1.52,16388,binary,HVAC_Floor_Style_H_001\Corridors\HVAC I 1x1 H v01.STL
+HVAC I 1x2 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\Corridors,I,1x2,,v01,50.8,62.2,39.78,2.0,2.45,1.57,25740,binary,HVAC_Floor_Style_H_001\Corridors\HVAC I 1x2 H v01.STL
+HVAC I 1x3 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\Corridors,I,1x3,,v01,76.2,62.2,39.78,3.0,2.45,1.57,31940,binary,HVAC_Floor_Style_H_001\Corridors\HVAC I 1x3 H v01.STL
+HVAC I 1x4 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\Corridors,I,1x4,,v01,101.6,66.03,39.78,4.0,2.6,1.57,66794,binary,HVAC_Floor_Style_H_001\Corridors\HVAC I 1x4 H v01.STL
+HVAC I 1x5 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\Corridors,I,1x5,,v01,127.0,69.83,39.78,5.0,2.75,1.57,84989,binary,HVAC_Floor_Style_H_001\Corridors\HVAC I 1x5 H v01.STL
+HVAC L 2x2 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\Corridors,L,2x2,,v01,69.2,69.2,39.78,2.72,2.72,1.57,51024,binary,HVAC_Floor_Style_H_001\Corridors\HVAC L 2x2 H v01.STL
+HVAC T 3x2 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\Corridors,T,3x2,,v01,69.2,76.2,39.78,2.72,3.0,1.57,55132,binary,HVAC_Floor_Style_H_001\Corridors\HVAC T 3x2 H v01.STL
+HVAC X 3x3 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\Corridors,X,3x3,,v01,76.2,76.2,39.78,3.0,3.0,1.57,77854,binary,HVAC_Floor_Style_H_001\Corridors\HVAC X 3x3 H v01.STL
+HVAC X Offset 4x4 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\Corridors,X,4x4,,v01,101.6,101.6,39.78,4.0,4.0,1.57,88972,binary,HVAC_Floor_Style_H_001\Corridors\HVAC X Offset 4x4 H v01.STL
+HVAC D 3x4 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\Rooms,D,3x4,,v01,120.5,122.18,54.91,4.74,4.81,2.16,226095,binary,HVAC_Floor_Style_H_001\Rooms\HVAC D 3x4 H v01.STL
+HVAC D 5x3 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\Rooms,D,5x3,,v01,113.81,145.6,39.78,4.48,5.73,1.57,151002,binary,HVAC_Floor_Style_H_001\Rooms\HVAC D 5x3 H v01.STL
+HVAC I 3x5 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\Rooms,I,3x5,,v01,127.0,127.0,42.33,5.0,5.0,1.67,200886,binary,HVAC_Floor_Style_H_001\Rooms\HVAC I 3x5 H v01.STL
+HVAC L 4x4 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\Rooms,L,4x4,,v01,127.0,127.0,42.33,5.0,5.0,1.67,235554,binary,HVAC_Floor_Style_H_001\Rooms\HVAC L 4x4 H v01.STL
+HVAC T 5x4 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\Rooms,T,5x4,,v01,127.0,127.0,45.41,5.0,5.0,1.79,176692,binary,HVAC_Floor_Style_H_001\Rooms\HVAC T 5x4 H v01.STL
+HVAC X 5x5 H v01,HVAC_Floor_Style_H_001,HVAC_Floor_Style_H_001\Rooms,X,5x5,,v01,127.0,127.0,39.77,5.0,5.0,1.57,165554,binary,HVAC_Floor_Style_H_001\Rooms\HVAC X 5x5 H v01.STL
+HVAC ST Entrance Grate v01,HVAC_Service_Tunnels_001,HVAC_Service_Tunnels_001,,,,v01,28.42,22.94,3.94,1.12,0.9,0.16,678,binary,HVAC_Service_Tunnels_001\HVAC ST Entrance Grate v01.STL
+HVAC ST Entrance v01,HVAC_Service_Tunnels_001,HVAC_Service_Tunnels_001,,,,v01,38.47,36.07,25.38,1.51,1.42,1.0,50776,binary,HVAC_Service_Tunnels_001\HVAC ST Entrance v01.STL
+HVAC ST I 1x Column B v01,HVAC_Service_Tunnels_001,HVAC_Service_Tunnels_001,I,,B,v01,38.48,48.66,25.4,1.51,1.92,1.0,43024,binary,HVAC_Service_Tunnels_001\HVAC ST I 1x Column B v01.STL
+HVAC ST I 1x Column v01,HVAC_Service_Tunnels_001,HVAC_Service_Tunnels_001,I,,,v01,38.48,48.66,25.4,1.51,1.92,1.0,47590,binary,HVAC_Service_Tunnels_001\HVAC ST I 1x Column v01.STL
+HVAC ST I 1x v01,HVAC_Service_Tunnels_001,HVAC_Service_Tunnels_001,I,,,v01,38.47,12.73,25.4,1.51,0.5,1.0,5974,binary,HVAC_Service_Tunnels_001\HVAC ST I 1x v01.STL
+HVAC ST Junction L v01,HVAC_Service_Tunnels_001,HVAC_Service_Tunnels_001,L,,,v01,31.94,12.73,31.94,1.26,0.5,1.26,9870,binary,HVAC_Service_Tunnels_001\HVAC ST Junction L v01.STL
+HVAC ST Junction T v01,HVAC_Service_Tunnels_001,HVAC_Service_Tunnels_001,T,,,v01,31.94,12.73,25.4,1.26,0.5,1.0,6342,binary,HVAC_Service_Tunnels_001\HVAC ST Junction T v01.STL
+HVAC ST Junction X v01,HVAC_Service_Tunnels_001,HVAC_Service_Tunnels_001,X,,,v01,25.4,9.87,25.4,1.0,0.39,1.0,7572,binary,HVAC_Service_Tunnels_001\HVAC ST Junction X v01.STL
+HVAC ST Ladder v01,HVAC_Service_Tunnels_001,HVAC_Service_Tunnels_001,Ladder,,,v01,38.47,48.66,29.7,1.51,1.92,1.17,35020,binary,HVAC_Service_Tunnels_001\HVAC ST Ladder v01.STL
+HVAC ST Riser v01,HVAC_Service_Tunnels_001,HVAC_Service_Tunnels_001,Riser,,,v01,31.75,15.89,25.4,1.25,0.63,1.0,39106,binary,HVAC_Service_Tunnels_001\HVAC ST Riser v01.STL
+HVAC C-Kit Corner Low v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,Corner,,,v01,43.85,43.8,39.78,1.73,1.72,1.57,17288,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Corner Low v01.STL
+HVAC C-Kit Corner Reverse v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,Corner,,,v01,25.4,25.4,39.78,1.0,1.0,1.57,14636,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Corner Reverse v01.STL
+HVAC C-Kit Corner v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,Corner,,,v01,43.85,43.8,39.78,1.73,1.72,1.57,23280,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Corner v01.STL
+HVAC C-Kit J Left v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,,,,v01,43.8,18.42,39.78,1.72,0.73,1.57,19246,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit J Left v01.STL
+HVAC C-Kit J Right v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,,,,v01,43.8,18.42,39.78,1.72,0.73,1.57,19246,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit J Right v01.STL
+HVAC C-Kit S Left v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,,,,v01,25.4,43.8,39.78,1.0,1.72,1.57,24610,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit S Left v01.STL
+HVAC C-Kit S Right v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,,,,v01,25.4,43.8,39.78,1.0,1.72,1.57,24610,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit S Right v01.STL
+HVAC C-Kit Straight 1x1 v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,Straight,1x1,,v01,25.4,43.82,39.78,1.0,1.73,1.57,10574,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Straight 1x1 v01.STL
+HVAC C-Kit Straight 1x2 v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,Straight,1x2,,v01,50.8,43.8,39.78,2.0,1.72,1.57,14872,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Straight 1x2 v01.STL
+HVAC C-Kit Straight 1x3 v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,Straight,1x3,,v01,76.2,43.8,39.78,3.0,1.72,1.57,17678,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Straight 1x3 v01.STL
+HVAC C-Kit Straight 1x4 v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,Straight,1x4,,v01,101.6,43.82,39.78,4.0,1.73,1.57,22816,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Straight 1x4 v01.STL
+HVAC C-Kit Straight 1x5 v02,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,Straight,1x5,,v02,130.05,47.62,39.78,5.12,1.87,1.57,46082,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Straight 1x5 v02.STL
+HVAC C-Kit Straight Fill v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,Straight,,,v01,25.4,18.42,39.78,1.0,0.73,1.57,7638,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Straight Fill v01.STL
+HVAC C-Kit Straight Low 1x1 v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,Straight,1x1,,v01,25.4,43.82,39.78,1.0,1.73,1.57,10444,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Straight Low 1x1 v01.STL
+HVAC C-Kit Straight Low 1x2 v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,Straight,1x2,,v01,50.8,43.8,39.78,2.0,1.72,1.57,14804,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Straight Low 1x2 v01.STL
+HVAC C-Kit Straight Low 1x3 v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,Straight,1x3,,v01,76.2,43.8,39.78,3.0,1.72,1.57,17506,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Straight Low 1x3 v01.STL
+HVAC C-Kit Straight Low 1x4 v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,Straight,1x4,,v01,101.6,43.8,39.78,4.0,1.72,1.57,22248,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Straight Low 1x4 v01.STL
+HVAC C-Kit Straight Low 1x5 v02,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,Straight,1x5,,v02,130.05,47.62,39.78,5.12,1.87,1.57,46230,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Straight Low 1x5 v02.STL
+HVAC C-Kit Tile 1x1 v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,,1x1,,v01,25.4,25.4,17.48,1.0,1.0,0.69,3012,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Tile 1x1 v01.STL
+HVAC C-Kit Tile 2x1 v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,,2x1,,v01,50.8,25.4,17.48,2.0,1.0,0.69,6424,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Tile 2x1 v01.STL
+HVAC C-Kit Tile 2x2 v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,,2x2,,v01,50.8,50.8,17.48,2.0,2.0,0.69,11200,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Tile 2x2 v01.STL
+HVAC C-Kit Tile Entrance 1x1 v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,,1x1,,v01,25.4,25.4,17.5,1.0,1.0,0.69,5798,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Tile Entrance 1x1 v01.STL
+HVAC C-Kit Tile Low 1x1 v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,,1x1,,v01,25.4,25.4,11.85,1.0,1.0,0.47,2772,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Tile Low 1x1 v01.STL
+HVAC C-Kit Tile Low 2x1 v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,,2x1,,v01,50.8,25.4,11.85,2.0,1.0,0.47,6050,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Tile Low 2x1 v01.STL
+HVAC C-Kit Tile Low 2x2 v01,HVAC_Tunnels_011,HVAC_Tunnels_011\C-Kit,,2x2,,v01,50.8,50.8,11.85,2.0,2.0,0.47,10726,binary,HVAC_Tunnels_011\C-Kit\HVAC C-Kit Tile Low 2x2 v01.STL
+HVAC Control Room Split A,HVAC_Tunnels_011,HVAC_Tunnels_011\Control Room,,,A,,97.29,106.54,54.97,3.83,4.19,2.16,774046,binary,HVAC_Tunnels_011\Control Room\HVAC Control Room Split A.STL
+HVAC Control Room Split B,HVAC_Tunnels_011,HVAC_Tunnels_011\Control Room,,,B,,90.93,103.85,49.47,3.58,4.09,1.95,538580,binary,HVAC_Tunnels_011\Control Room\HVAC Control Room Split B.STL
+HVAC Control Room Split C,HVAC_Tunnels_011,HVAC_Tunnels_011\Control Room,,,C,,161.84,96.96,38.62,6.37,3.82,1.52,668198,binary,HVAC_Tunnels_011\Control Room\HVAC Control Room Split C.STL
+HVAC Control Room,HVAC_Tunnels_011,HVAC_Tunnels_011\Control Room,,,,,182.65,198.72,54.97,7.19,7.82,2.16,1968564,binary,HVAC_Tunnels_011\Control Room\HVAC Control Room.STL
+HVAC D 3x4 A,HVAC_Tunnels_011,HVAC_Tunnels_011\Rooms D,D,3x4,A,,127.0,127.0,57.85,5.0,5.0,2.28,219990,binary,HVAC_Tunnels_011\Rooms D\HVAC D 3x4 A.STL
+HVAC D 3x4 G,HVAC_Tunnels_011,HVAC_Tunnels_011\Rooms D,D,3x4,G,,120.5,122.18,54.91,4.74,4.81,2.16,199592,binary,HVAC_Tunnels_011\Rooms D\HVAC D 3x4 G.STL
+HVAC D 5x3 A v02,HVAC_Tunnels_011,HVAC_Tunnels_011\Rooms D,D,5x3,A,v02,128.62,147.6,79.79,5.06,5.81,3.14,418374,binary,HVAC_Tunnels_011\Rooms D\HVAC D 5x3 A v02.STL
+HVAC D 5x3 G,HVAC_Tunnels_011,HVAC_Tunnels_011\Rooms D,D,5x3,G,,113.81,145.6,39.78,4.48,5.73,1.57,136828,binary,HVAC_Tunnels_011\Rooms D\HVAC D 5x3 G.STL
+HVAC D 5x3 Hatch,HVAC_Tunnels_011,HVAC_Tunnels_011\Rooms D,D,5x3,,,22.49,22.49,6.5,0.89,0.89,0.26,1292,binary,HVAC_Tunnels_011\Rooms D\HVAC D 5x3 Hatch.STL
+HVAC I 3x5 A v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Rooms I,I,3x5,A,v01,127.0,127.0,51.52,5.0,5.0,2.03,264388,binary,HVAC_Tunnels_011\Rooms I\HVAC I 3x5 A v01.STL
+HVAC I 3x5 G v02,HVAC_Tunnels_011,HVAC_Tunnels_011\Rooms I,I,3x5,G,v02,127.0,127.0,42.33,5.0,5.0,1.67,201894,binary,HVAC_Tunnels_011\Rooms I\HVAC I 3x5 G v02.STL
+HVAC L 4x4 A v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Rooms L,L,4x4,A,v01,127.0,127.0,45.97,5.0,5.0,1.81,194042,binary,HVAC_Tunnels_011\Rooms L\HVAC L 4x4 A v01.STL
+HVAC L 4x4 B v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Rooms L,L,4x4,B,v01,127.0,127.0,42.33,5.0,5.0,1.67,212204,binary,HVAC_Tunnels_011\Rooms L\HVAC L 4x4 B v01.STL
+HVAC L 4x4 G v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Rooms L,L,4x4,G,v01,127.0,127.0,42.33,5.0,5.0,1.67,212780,binary,HVAC_Tunnels_011\Rooms L\HVAC L 4x4 G v01.STL
+HVAC T 5x4 A v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Rooms T,T,5x4,A,v01,127.0,127.0,45.41,5.0,5.0,1.79,196436,binary,HVAC_Tunnels_011\Rooms T\HVAC T 5x4 A v01.STL
+HVAC T 5x4 G v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Rooms T,T,5x4,G,v01,127.0,127.0,45.41,5.0,5.0,1.79,165552,binary,HVAC_Tunnels_011\Rooms T\HVAC T 5x4 G v01.STL
+HVAC X 5x5 A v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Rooms X,X,5x5,A,v01,127.0,127.0,39.78,5.0,5.0,1.57,230768,binary,HVAC_Tunnels_011\Rooms X\HVAC X 5x5 A v01.STL
+HVAC X 5x5 G v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Rooms X,X,5x5,G,v01,127.0,127.0,39.78,5.0,5.0,1.57,152898,binary,HVAC_Tunnels_011\Rooms X\HVAC X 5x5 G v01.STL
+HVAC Coupling OO Base v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Transitional,Coupling,,,v01,50.8,101.6,68.3,2.0,4.0,2.69,37402,binary,HVAC_Tunnels_011\Transitional\HVAC Coupling OO Base v01.STL
+HVAC Coupling OO Fan Looser v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Transitional,Coupling,,,v01,41.84,42.41,9.9,1.65,1.67,0.39,12080,binary,HVAC_Tunnels_011\Transitional\HVAC Coupling OO Fan Looser v01.STL
+HVAC Coupling OO Fan v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Transitional,Coupling,,,v01,41.84,42.41,9.9,1.65,1.67,0.39,12030,binary,HVAC_Tunnels_011\Transitional\HVAC Coupling OO Fan v01.STL
+HVAC Coupling OO OxyPump v02,HVAC_Tunnels_011,HVAC_Tunnels_011\Transitional,Coupling,,,v02,76.2,127.0,91.07,3.0,5.0,3.59,138312,binary,HVAC_Tunnels_011\Transitional\HVAC Coupling OO OxyPump v02.STL
+HVAC Coupling OO Tealight v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Transitional,Coupling,,,v01,31.68,79.02,60.0,1.25,3.11,2.36,3872,binary,HVAC_Tunnels_011\Transitional\HVAC Coupling OO Tealight v01.STL
+HVAC Coupling OO Top v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Transitional,Coupling,,,v01,41.6,101.6,23.24,1.64,4.0,0.92,7540,binary,HVAC_Tunnels_011\Transitional\HVAC Coupling OO Top v01.STL
+HVAC Coupling OO Vent v02,HVAC_Tunnels_011,HVAC_Tunnels_011\Transitional,Coupling,,,v02,47.31,52.18,7.84,1.86,2.05,0.31,4958,binary,HVAC_Tunnels_011\Transitional\HVAC Coupling OO Vent v02.STL
+HVAC Coupling SF Fan Looser v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Transitional,Coupling,,,v01,49.51,50.19,11.72,1.95,1.98,0.46,12146,binary,HVAC_Tunnels_011\Transitional\HVAC Coupling SF Fan Looser v01.STL
+HVAC Coupling SF Fan v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Transitional,Coupling,,,v01,49.51,50.19,11.72,1.95,1.98,0.46,12146,binary,HVAC_Tunnels_011\Transitional\HVAC Coupling SF Fan v01.STL
+HVAC Coupling SF v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Transitional,Coupling,,,v01,16.73,94.32,68.5,0.66,3.71,2.7,30314,binary,HVAC_Tunnels_011\Transitional\HVAC Coupling SF v01.STL
+HVAC Coupling SF Vent v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Transitional,Coupling,,,v01,56.68,61.76,9.29,2.23,2.43,0.37,5122,binary,HVAC_Tunnels_011\Transitional\HVAC Coupling SF Vent v01.STL
+HVAC Coupling SF Wall v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Transitional,Coupling,,,v01,44.99,101.6,69.85,1.77,4.0,2.75,28404,binary,HVAC_Tunnels_011\Transitional\HVAC Coupling SF Wall v01.STL
+HVAC I 1x1 A v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x1,I,1x1,A,v01,25.4,58.77,38.63,1.0,2.31,1.52,20236,binary,HVAC_Tunnels_011\Tunnels I\1x1\HVAC I 1x1 A v01.STL
+HVAC I 1x1 B v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x1,I,1x1,B,v01,25.4,58.77,38.63,1.0,2.31,1.52,17514,binary,HVAC_Tunnels_011\Tunnels I\1x1\HVAC I 1x1 B v01.STL
+HVAC I 1x1 C v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x1,I,1x1,C,v01,25.4,58.77,38.63,1.0,2.31,1.52,16356,binary,HVAC_Tunnels_011\Tunnels I\1x1\HVAC I 1x1 C v01.STL
+HVAC I 1x1 D v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x1,I,1x1,D,v01,25.4,58.77,38.63,1.0,2.31,1.52,15764,binary,HVAC_Tunnels_011\Tunnels I\1x1\HVAC I 1x1 D v01.STL
+HVAC I 1x1 E v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x1,I,1x1,E,v01,25.4,58.77,38.63,1.0,2.31,1.52,20188,binary,HVAC_Tunnels_011\Tunnels I\1x1\HVAC I 1x1 E v01.STL
+HVAC I 1x1 F v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x1,I,1x1,F,v01,25.4,58.77,38.63,1.0,2.31,1.52,24866,binary,HVAC_Tunnels_011\Tunnels I\1x1\HVAC I 1x1 F v01.STL
+HVAC I 1x1 G v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x1,I,1x1,G,v01,25.4,58.77,38.63,1.0,2.31,1.52,17478,binary,HVAC_Tunnels_011\Tunnels I\1x1\HVAC I 1x1 G v01.STL
+HVAC I 1x2 A v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x2,I,1x2,A,v01,50.8,62.2,39.78,2.0,2.45,1.57,31580,binary,HVAC_Tunnels_011\Tunnels I\1x2\HVAC I 1x2 A v01.STL
+HVAC I 1x2 B v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x2,I,1x2,B,v01,50.8,62.2,39.78,2.0,2.45,1.57,26192,binary,HVAC_Tunnels_011\Tunnels I\1x2\HVAC I 1x2 B v01.STL
+HVAC I 1x2 C v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x2,I,1x2,C,v01,50.8,62.2,39.78,2.0,2.45,1.57,23810,binary,HVAC_Tunnels_011\Tunnels I\1x2\HVAC I 1x2 C v01.STL
+HVAC I 1x2 C02 v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x2,I,1x2,,v01,50.8,62.2,39.77,2.0,2.45,1.57,23798,binary,HVAC_Tunnels_011\Tunnels I\1x2\HVAC I 1x2 C02 v01.STL
+HVAC I 1x2 D v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x2,I,1x2,D,v01,50.8,62.2,39.78,2.0,2.45,1.57,22774,binary,HVAC_Tunnels_011\Tunnels I\1x2\HVAC I 1x2 D v01.STL
+HVAC I 1x2 E v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x2,I,1x2,E,v01,50.8,62.2,39.78,2.0,2.45,1.57,31248,binary,HVAC_Tunnels_011\Tunnels I\1x2\HVAC I 1x2 E v01.STL
+HVAC I 1x2 F v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x2,I,1x2,F,v01,50.8,62.2,39.78,2.0,2.45,1.57,43618,binary,HVAC_Tunnels_011\Tunnels I\1x2\HVAC I 1x2 F v01.STL
+HVAC I 1x2 G v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x2,I,1x2,G,v01,50.8,62.2,39.78,2.0,2.45,1.57,26230,binary,HVAC_Tunnels_011\Tunnels I\1x2\HVAC I 1x2 G v01.STL
+HVAC I 1x3 C02 v02,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x2,I,1x3,,v02,76.2,62.2,39.78,3.0,2.45,1.57,24477,binary,HVAC_Tunnels_011\Tunnels I\1x2\HVAC I 1x3 C02 v02.STL
+HVAC I 1x3 A v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x3,I,1x3,A,v01,76.2,62.2,39.78,3.0,2.45,1.57,37044,binary,HVAC_Tunnels_011\Tunnels I\1x3\HVAC I 1x3 A v01.STL
+HVAC I 1x3 B v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x3,I,1x3,B,v01,76.2,62.2,39.78,3.0,2.45,1.57,28786,binary,HVAC_Tunnels_011\Tunnels I\1x3\HVAC I 1x3 B v01.STL
+HVAC I 1x3 C v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x3,I,1x3,C,v01,76.2,62.2,39.78,3.0,2.45,1.57,25218,binary,HVAC_Tunnels_011\Tunnels I\1x3\HVAC I 1x3 C v01.STL
+HVAC I 1x3 D v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x3,I,1x3,D,v01,76.2,62.2,39.78,3.0,2.45,1.57,23572,binary,HVAC_Tunnels_011\Tunnels I\1x3\HVAC I 1x3 D v01.STL
+HVAC I 1x3 E v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x3,I,1x3,E,v01,76.2,62.2,39.78,3.0,2.45,1.57,36438,binary,HVAC_Tunnels_011\Tunnels I\1x3\HVAC I 1x3 E v01.STL
+HVAC I 1x3 F v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x3,I,1x3,F,v01,76.2,62.2,39.78,3.0,2.45,1.57,53316,binary,HVAC_Tunnels_011\Tunnels I\1x3\HVAC I 1x3 F v01.STL
+HVAC I 1x3 G v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x3,I,1x3,G,v01,76.2,62.2,39.78,3.0,2.45,1.57,29538,binary,HVAC_Tunnels_011\Tunnels I\1x3\HVAC I 1x3 G v01.STL
+HVAC I 1x4 A v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x4,I,1x4,A,v01,101.6,66.03,39.78,4.0,2.6,1.57,74632,binary,HVAC_Tunnels_011\Tunnels I\1x4\HVAC I 1x4 A v01.STL
+HVAC I 1x4 B v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x4,I,1x4,B,v01,101.6,66.03,39.78,4.0,2.6,1.57,62934,binary,HVAC_Tunnels_011\Tunnels I\1x4\HVAC I 1x4 B v01.STL
+HVAC I 1x4 C v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x4,I,1x4,C,v01,101.6,66.03,39.78,4.0,2.6,1.57,49046,binary,HVAC_Tunnels_011\Tunnels I\1x4\HVAC I 1x4 C v01.STL
+HVAC I 1x4 D v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x4,I,1x4,D,v01,101.6,69.83,39.78,4.0,2.75,1.57,63140,binary,HVAC_Tunnels_011\Tunnels I\1x4\HVAC I 1x4 D v01.STL
+HVAC I 1x4 E v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x4,I,1x4,E,v01,101.6,62.23,39.78,4.0,2.45,1.57,48612,binary,HVAC_Tunnels_011\Tunnels I\1x4\HVAC I 1x4 E v01.STL
+HVAC I 1x4 F v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x4,I,1x4,F,v01,101.6,62.23,39.78,4.0,2.45,1.57,71524,binary,HVAC_Tunnels_011\Tunnels I\1x4\HVAC I 1x4 F v01.STL
+HVAC I 1x4 G v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x4,I,1x4,G,v01,101.6,66.03,39.78,4.0,2.6,1.57,63706,binary,HVAC_Tunnels_011\Tunnels I\1x4\HVAC I 1x4 G v01.STL
+HVAC I 1x5 A v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x5,I,1x5,A,v01,127.0,69.83,39.78,5.0,2.75,1.57,91654,binary,HVAC_Tunnels_011\Tunnels I\1x5\HVAC I 1x5 A v01.STL
+HVAC I 1x5 B v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x5,I,1x5,B,v01,127.0,69.83,39.78,5.0,2.75,1.57,77712,binary,HVAC_Tunnels_011\Tunnels I\1x5\HVAC I 1x5 B v01.STL
+HVAC I 1x5 C v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x5,I,1x5,C,v01,127.0,69.83,39.78,5.0,2.75,1.57,72550,binary,HVAC_Tunnels_011\Tunnels I\1x5\HVAC I 1x5 C v01.STL
+HVAC I 1x5 D v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x5,I,1x5,D,v01,127.0,69.83,39.78,5.0,2.75,1.57,65666,binary,HVAC_Tunnels_011\Tunnels I\1x5\HVAC I 1x5 D v01.STL
+HVAC I 1x5 E v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x5,I,1x5,E,v01,127.0,69.83,39.78,5.0,2.75,1.57,97456,binary,HVAC_Tunnels_011\Tunnels I\1x5\HVAC I 1x5 E v01.STL
+HVAC I 1x5 F v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x5,I,1x5,F,v01,127.0,69.83,39.78,5.0,2.75,1.57,127278,binary,HVAC_Tunnels_011\Tunnels I\1x5\HVAC I 1x5 F v01.STL
+HVAC I 1x5 G v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels I\1x5,I,1x5,G,v01,127.0,69.83,39.78,5.0,2.75,1.57,77960,binary,HVAC_Tunnels_011\Tunnels I\1x5\HVAC I 1x5 G v01.STL
+HVAC L 2x2 A v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels L,L,2x2,A,v01,69.2,69.2,39.78,2.72,2.72,1.57,61158,binary,HVAC_Tunnels_011\Tunnels L\HVAC L 2x2 A v01.STL
+HVAC L 2x2 B v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels L,L,2x2,B,v01,69.2,69.2,39.78,2.72,2.72,1.57,52794,binary,HVAC_Tunnels_011\Tunnels L\HVAC L 2x2 B v01.STL
+HVAC L 2x2 C v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels L,L,2x2,C,v01,69.2,69.2,39.78,2.72,2.72,1.57,49390,binary,HVAC_Tunnels_011\Tunnels L\HVAC L 2x2 C v01.STL
+HVAC L 2x2 D v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels L,L,2x2,D,v01,69.2,69.2,39.78,2.72,2.72,1.57,47226,binary,HVAC_Tunnels_011\Tunnels L\HVAC L 2x2 D v01.STL
+HVAC L 2x2 E v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels L,L,2x2,E,v01,69.2,69.2,39.78,2.72,2.72,1.57,60368,binary,HVAC_Tunnels_011\Tunnels L\HVAC L 2x2 E v01.STL
+HVAC L 2x2 F v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels L,L,2x2,F,v01,69.2,69.2,39.78,2.72,2.72,1.57,78038,binary,HVAC_Tunnels_011\Tunnels L\HVAC L 2x2 F v01.STL
+HVAC L 2x2 G v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels L,L,2x2,G,v01,69.2,69.2,39.78,2.72,2.72,1.57,52976,binary,HVAC_Tunnels_011\Tunnels L\HVAC L 2x2 G v01.STL
+HVAC T 3x2 A v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels T,T,3x2,A,v01,69.2,76.2,39.78,2.72,3.0,1.57,70010,binary,HVAC_Tunnels_011\Tunnels T\HVAC T 3x2 A v01.STL
+HVAC T 3x2 B v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels T,T,3x2,B,v01,69.2,76.2,39.78,2.72,3.0,1.57,58738,binary,HVAC_Tunnels_011\Tunnels T\HVAC T 3x2 B v01.STL
+HVAC T 3x2 C v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels T,T,3x2,C,v01,69.2,76.2,39.78,2.72,3.0,1.57,54288,binary,HVAC_Tunnels_011\Tunnels T\HVAC T 3x2 C v01.STL
+HVAC T 3x2 D v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels T,T,3x2,D,v01,69.2,76.2,39.78,2.72,3.0,1.57,52008,binary,HVAC_Tunnels_011\Tunnels T\HVAC T 3x2 D v01.STL
+HVAC T 3x2 E v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels T,T,3x2,E,v01,69.2,76.2,39.78,2.72,3.0,1.57,69106,binary,HVAC_Tunnels_011\Tunnels T\HVAC T 3x2 E v01.STL
+HVAC T 3x2 F v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels T,T,3x2,F,v01,69.2,76.2,39.78,2.72,3.0,1.57,90916,binary,HVAC_Tunnels_011\Tunnels T\HVAC T 3x2 F v01.STL
+HVAC T 3x2 G v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels T,T,3x2,G,v01,69.2,76.2,39.78,2.72,3.0,1.57,58708,binary,HVAC_Tunnels_011\Tunnels T\HVAC T 3x2 G v01.STL
+HVAC X 3x3 A v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels X\3x3,X,3x3,A,v01,76.2,76.2,39.78,3.0,3.0,1.57,98280,binary,HVAC_Tunnels_011\Tunnels X\3x3\HVAC X 3x3 A v01.STL
+HVAC X 3x3 B v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels X\3x3,X,3x3,B,v01,76.2,76.2,39.78,3.0,3.0,1.57,84236,binary,HVAC_Tunnels_011\Tunnels X\3x3\HVAC X 3x3 B v01.STL
+HVAC X 3x3 C v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels X\3x3,X,3x3,C,v01,76.2,76.2,39.78,3.0,3.0,1.57,78188,binary,HVAC_Tunnels_011\Tunnels X\3x3\HVAC X 3x3 C v01.STL
+HVAC X 3x3 D v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels X\3x3,X,3x3,D,v01,76.2,76.2,39.78,3.0,3.0,1.57,75748,binary,HVAC_Tunnels_011\Tunnels X\3x3\HVAC X 3x3 D v01.STL
+HVAC X 3x3 E v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels X\3x3,X,3x3,E,v01,76.2,76.2,39.78,3.0,3.0,1.57,96076,binary,HVAC_Tunnels_011\Tunnels X\3x3\HVAC X 3x3 E v01.STL
+HVAC X 3x3 F v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels X\3x3,X,3x3,F,v01,76.2,76.2,39.78,3.0,3.0,1.57,124302,binary,HVAC_Tunnels_011\Tunnels X\3x3\HVAC X 3x3 F v01.STL
+HVAC X 3x3 G v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels X\3x3,X,3x3,G,v01,76.2,76.2,39.78,3.0,3.0,1.57,83696,binary,HVAC_Tunnels_011\Tunnels X\3x3\HVAC X 3x3 G v01.STL
+HVAC X Offset 4x4 A v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels X\4x4 Offset,X,4x4,A,v01,101.72,101.72,39.78,4.0,4.0,1.57,145504,binary,HVAC_Tunnels_011\Tunnels X\4x4 Offset\HVAC X Offset 4x4 A v01.STL
+HVAC X Offset 4x4 B v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels X\4x4 Offset,X,4x4,B,v01,101.72,101.72,39.78,4.0,4.0,1.57,87040,binary,HVAC_Tunnels_011\Tunnels X\4x4 Offset\HVAC X Offset 4x4 B v01.STL
+HVAC X Offset 4x4 C v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels X\4x4 Offset,X,4x4,C,v01,101.72,101.72,39.78,4.0,4.0,1.57,77916,binary,HVAC_Tunnels_011\Tunnels X\4x4 Offset\HVAC X Offset 4x4 C v01.STL
+HVAC X Offset 4x4 D v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels X\4x4 Offset,X,4x4,D,v01,101.72,101.72,39.78,4.0,4.0,1.57,73492,binary,HVAC_Tunnels_011\Tunnels X\4x4 Offset\HVAC X Offset 4x4 D v01.STL
+HVAC X Offset 4x4 E v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels X\4x4 Offset,X,4x4,E,v01,101.72,101.72,39.78,4.0,4.0,1.57,107280,binary,HVAC_Tunnels_011\Tunnels X\4x4 Offset\HVAC X Offset 4x4 E v01.STL
+HVAC X Offset 4x4 F v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels X\4x4 Offset,X,4x4,F,v01,101.72,101.72,39.78,4.0,4.0,1.57,152960,binary,HVAC_Tunnels_011\Tunnels X\4x4 Offset\HVAC X Offset 4x4 F v01.STL
+HVAC X Offset 4x4 G v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Tunnels X\4x4 Offset,X,4x4,G,v01,101.72,101.72,39.78,4.0,4.0,1.57,87880,binary,HVAC_Tunnels_011\Tunnels X\4x4 Offset\HVAC X Offset 4x4 G v01.STL
+HVAC Chute A v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,,,A,v01,62.2,81.55,39.95,2.45,3.21,1.57,33486,binary,HVAC_Tunnels_011\Utility\HVAC Chute A v01.STL
+HVAC D 1x1 A v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,D,1x1,A,v01,62.2,42.31,39.93,2.45,1.67,1.57,31248,binary,HVAC_Tunnels_011\Utility\HVAC D 1x1 A v01.STL
+HVAC D 1x1 E v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,D,1x1,E,v01,62.2,42.31,39.93,2.45,1.67,1.57,30888,binary,HVAC_Tunnels_011\Utility\HVAC D 1x1 E v01.STL
+HVAC D 1x1 G v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,D,1x1,G,v01,62.2,42.31,39.93,2.45,1.67,1.57,28482,binary,HVAC_Tunnels_011\Utility\HVAC D 1x1 G v01.STL
+HVAC Door 2.0 A v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,Door,,A,v01,3.87,50.47,47.17,0.15,1.99,1.86,14778,binary,HVAC_Tunnels_011\Utility\HVAC Door 2.0 A v01.STL
+HVAC Door 2.0 B v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,Door,,B,v01,3.87,50.47,47.17,0.15,1.99,1.86,15436,binary,HVAC_Tunnels_011\Utility\HVAC Door 2.0 B v01.STL
+HVAC Door 2.0 C v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,Door,,C,v01,3.87,50.47,47.17,0.15,1.99,1.86,5866,binary,HVAC_Tunnels_011\Utility\HVAC Door 2.0 C v01.STL
+HVAC Door 2.0 D v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,D,,D,v01,3.87,50.48,47.17,0.15,1.99,1.86,5728,binary,HVAC_Tunnels_011\Utility\HVAC Door 2.0 D v01.STL
+HVAC Door 2.0 E v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,Door,,E,v01,3.87,50.47,47.17,0.15,1.99,1.86,8418,binary,HVAC_Tunnels_011\Utility\HVAC Door 2.0 E v01.STL
+HVAC Door 2.0 F v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,Door,,F,v01,3.87,50.48,47.17,0.15,1.99,1.86,12024,binary,HVAC_Tunnels_011\Utility\HVAC Door 2.0 F v01.STL
+HVAC Door 2.0 G v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,Door,,G,v01,4.46,50.47,47.17,0.18,1.99,1.86,9756,binary,HVAC_Tunnels_011\Utility\HVAC Door 2.0 G v01.STL
+HVAC Door Back 2.0 v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,Door,,,v01,49.53,64.91,13.96,1.95,2.56,0.55,8144,binary,HVAC_Tunnels_011\Utility\HVAC Door Back 2.0 v01.STL
+HVAC Door Front 2.0 v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,Door,,,v01,49.53,64.91,12.05,1.95,2.56,0.47,9772,binary,HVAC_Tunnels_011\Utility\HVAC Door Front 2.0 v01.STL
+HVAC Door Iris v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,Door,,,v01,50.48,45.82,3.86,1.99,1.8,0.15,10548,binary,HVAC_Tunnels_011\Utility\HVAC Door Iris v01.STL
+HVAC Door Tile Frame v02,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,Door,,,v02,25.89,79.37,69.52,1.02,3.12,2.74,50608,binary,HVAC_Tunnels_011\Utility\HVAC Door Tile Frame v02.STL
+HVAC Door Tile Grate v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,Door,,,v01,51.19,31.4,7.41,2.02,1.24,0.29,11166,binary,HVAC_Tunnels_011\Utility\HVAC Door Tile Grate v01.STL
+HVAC Door Tile Iris v02,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,Door,,,v02,25.69,71.48,67.03,1.01,2.81,2.64,44740,binary,HVAC_Tunnels_011\Utility\HVAC Door Tile Iris v02.STL
+HVAC I 1x1 Hole v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,I,1x1,,v01,25.51,58.77,38.63,1.0,2.31,1.52,420656,binary,HVAC_Tunnels_011\Utility\HVAC I 1x1 Hole v01.STL
+HVAC Riser Arch v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,Riser,,,v01,62.8,42.4,69.89,2.47,1.67,2.75,6726,binary,HVAC_Tunnels_011\Utility\HVAC Riser Arch v01.STL
+HVAC Riser v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,Riser,,,v01,10.8,42.4,69.89,0.43,1.67,2.75,5004,binary,HVAC_Tunnels_011\Utility\HVAC Riser v01.STL
+HVAC Terminus Door,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,Door,,,,6.19,47.85,36.47,0.24,1.88,1.44,3072,binary,HVAC_Tunnels_011\Utility\HVAC Terminus Door.STL
+HVAC Terminus Frame,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,,,,,12.7,62.2,39.78,0.5,2.45,1.57,7096,binary,HVAC_Tunnels_011\Utility\HVAC Terminus Frame.STL
+HVAC Tunnel Terminus v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility,,,,v01,12.7,62.2,42.33,0.5,2.45,1.67,9890,binary,HVAC_Tunnels_011\Utility\HVAC Tunnel Terminus v01.STL
+HVAC Door A v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility\Legacy Files,Door,,A,v01,3.87,50.48,45.67,0.15,1.99,1.8,14686,binary,HVAC_Tunnels_011\Utility\Legacy Files\HVAC Door A v01.STL
+HVAC Door B v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility\Legacy Files,Door,,B,v01,3.87,50.48,45.67,0.15,1.99,1.8,15398,binary,HVAC_Tunnels_011\Utility\Legacy Files\HVAC Door B v01.STL
+HVAC Door Back Universal,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility\Legacy Files,Door,,,,49.53,64.91,9.01,1.95,2.56,0.35,6211,binary,HVAC_Tunnels_011\Utility\Legacy Files\HVAC Door Back Universal.STL
+HVAC Door Back v02,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility\Legacy Files,Door,,,v02,49.53,64.91,9.01,1.95,2.56,0.35,5928,binary,HVAC_Tunnels_011\Utility\Legacy Files\HVAC Door Back v02.STL
+HVAC Door C v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility\Legacy Files,Door,,C,v01,3.87,50.48,45.67,0.15,1.99,1.8,5480,binary,HVAC_Tunnels_011\Utility\Legacy Files\HVAC Door C v01.STL
+HVAC Door D v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility\Legacy Files,D,,D,v01,3.87,50.48,45.67,0.15,1.99,1.8,5540,binary,HVAC_Tunnels_011\Utility\Legacy Files\HVAC Door D v01.STL
+HVAC Door E v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility\Legacy Files,Door,,E,v01,3.87,50.48,45.67,0.15,1.99,1.8,8074,binary,HVAC_Tunnels_011\Utility\Legacy Files\HVAC Door E v01.STL
+HVAC Door F v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility\Legacy Files,Door,,F,v01,3.87,50.48,45.67,0.15,1.99,1.8,10306,binary,HVAC_Tunnels_011\Utility\Legacy Files\HVAC Door F v01.STL
+HVAC Door Front GTiles v03,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility\Legacy Files,Door,,,v03,54.98,64.91,10.25,2.16,2.56,0.4,7264,binary,HVAC_Tunnels_011\Utility\Legacy Files\HVAC Door Front GTiles v03.STL
+HVAC Door Front Universal,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility\Legacy Files,Door,,,,49.53,64.91,10.25,1.95,2.56,0.4,7178,binary,HVAC_Tunnels_011\Utility\Legacy Files\HVAC Door Front Universal.STL
+HVAC Door Front v03,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility\Legacy Files,Door,,,v03,54.98,64.91,10.25,2.16,2.56,0.4,7106,binary,HVAC_Tunnels_011\Utility\Legacy Files\HVAC Door Front v03.STL
+HVAC Door G v01,HVAC_Tunnels_011,HVAC_Tunnels_011\Utility\Legacy Files,Door,,G,v01,4.46,50.48,45.67,0.18,1.99,1.8,9666,binary,HVAC_Tunnels_011\Utility\Legacy Files\HVAC Door G v01.STL
+SF Ladder v01,SF_Ladder_v01,SF_Ladder_v01,Ladder,,,v01,23.4,62.75,16.63,0.92,2.47,0.65,7184,binary,SF_Ladder_v01\SF Ladder v01.STL
